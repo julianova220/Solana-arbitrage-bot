@@ -1,7 +1,6 @@
 test-ledger/
 node_modules/
 sdks/
-.vscode/
 
 # See http://help.github.com/ignore-files/ for more about ignoring files.
 
@@ -43,11 +42,6 @@ bower_components
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
 
 # misc
 .sass-cache
@@ -96,3 +90,7 @@ Thumbs.db
 
 
 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
